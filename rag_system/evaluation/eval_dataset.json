@@ -1,0 +1,64 @@
+[
+  {
+    "question": "What should the GitHub repository be named for the submission?",
+    "relevant_doc_ids": [
+      "chunk_5"
+    ],
+    "reference_answer": "A public GitHub repository named yourname-midsem-phase2, without the node_modules folder.",
+    "should_refuse": false
+  },
+  {
+    "question": "Which libraries or concepts are not allowed in the project?",
+    "relevant_doc_ids": [
+      "chunk_4"
+    ],
+    "reference_answer": "Concepts or libraries not taught in class, including Context API, Redux, UI kits, and CSS frameworks.",
+    "should_refuse": false
+  },
+  {
+    "question": "Where should the JSON dataset be copied in the project?",
+    "relevant_doc_ids": [
+      "chunk_0"
+    ],
+    "reference_answer": "Only the dataset file for the assigned problem statement (P0-P9) should be copied into the src/data/ directory.",
+    "should_refuse": false
+  },
+  {
+    "question": "What must the README.md file contain?",
+    "relevant_doc_ids": [
+      "chunk_6"
+    ],
+    "reference_answer": "Student name, roll number, assigned problem statement number, and instructions to install dependencies and run the app (npm install, npm run dev).",
+    "should_refuse": false
+  },
+  {
+    "question": "What are the routes for P0 Library Book Manager?",
+    "relevant_doc_ids": [
+      "chunk_6"
+    ],
+    "reference_answer": "The file is books.js and the routes are /, /books, /books/:id and /issued.",
+    "should_refuse": false
+  },
+  {
+    "question": "What happens when the Issue and Return buttons are clicked in P0?",
+    "relevant_doc_ids": [
+      "chunk_6"
+    ],
+    "reference_answer": "Issue sets isIssued to true and decreases availableCopies by 1. Return sets isIssued to false and increases availableCopies by 1.",
+    "should_refuse": false
+  },
+  {
+    "question": "When does the room badge show Full in P1 Hostel Room Booking?",
+    "relevant_doc_ids": [
+      "chunk_6"
+    ],
+    "reference_answer": "The badge shows Full if occupied === capacity, otherwise it shows N beds left.",
+    "should_refuse": false
+  },
+  {
+    "question": "Who won the 2022 FIFA World Cup?",
+    "relevant_doc_ids": [],
+    "reference_answer": null,
+    "should_refuse": true
+  }
+]
